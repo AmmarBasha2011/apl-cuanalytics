@@ -1,0 +1,20 @@
+{
+  "name": "cuanalytics",
+  "package": "cuanalytics",
+  "version": "1.0.0",
+  "title": "مكتبة cuanalytics — مكتبة cuanalytics للغة APL للغة APL",
+  "description": "مكتبة cuanalytics للغة APL. كلمات عربية للغة APL تلف حزمة cuanalytics.",
+  "entry": "cuanalytics_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cuanalytics"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cuanalytics"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cuanalytics"
+}
