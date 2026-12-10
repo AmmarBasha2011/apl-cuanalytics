@@ -3,7 +3,7 @@
  "package": "cuanalytics",
  "version": "1.0.0",
  "title": "مكتبة cuanalytics للغة APL",
- "description": "مكتبة cuanalytics للغة APL. كلمات عربية للغة APL تلف حزمة cuanalytics.",
+ "description": "أدوات تحليل أعمال تعليمية بأسماء عربية: تحجيم البيانات وتقسيمها وشجرة قرار بسيطة.",
  "entry": "cuanalytics_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
